@@ -1,0 +1,6 @@
+{
+  "name": "나이스 급식 & AI 한줄평",
+  "description": "달력에서 날짜를 선택하여 전국 학교의 급식 식단을 조회하고, Gemini AI가 들려주는 재치 있고 유쾌한 메뉴 한줄평을 감상하는 풀스택 웹앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
